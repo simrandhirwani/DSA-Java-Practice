@@ -61,7 +61,7 @@ public class dividenconquer {
 
     }
 
-    public static void partition(int arr[],int si,int ei){
+    public static int partition(int arr[],int si,int ei){
         int pivot = arr[ei];
         int i = si-1; // to make space smaller than pivot
 
@@ -78,6 +78,7 @@ public class dividenconquer {
         int temp = pivot;
         arr[ei]=arr[i]; //pivot = arr[i] nhi likhna hai becoz arr is only call by reference not variable 
         arr[i]=temp;
+        return i;
     }
 
     public static int rotatedarray(int arr[],int target,int si,int ei){

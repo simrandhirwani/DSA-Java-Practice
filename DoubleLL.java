@@ -57,7 +57,7 @@ public class DoubleLL {
         return val;
     }
 
-    //reverse a dounly linkedlist
+    //reverse a doubly linkedlist
     public void reverse(){
         node curr = head;
         node prev = null;
